@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Music, Gauge, BookOpen } from 'lucide-react';
+import MetronomePage from './pages/MetronomePage';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('chords');
@@ -100,11 +101,8 @@ export default function App() {
           </section>
         )}
 
-        {activeTab === 'metronome' && (
-          <div className="studio-placeholder">
-            Metronome workspace ready — we will plug in Tone.js here next!
-          </div>
-        )}
+        {/* Render the Metronome when the Metronome tab is selected */}
+        {activeTab === 'metronome' && <MetronomePage />}
 
         {activeTab === 'theory' && (
           <div className="studio-placeholder">

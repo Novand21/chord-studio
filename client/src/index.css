@@ -72,4 +72,55 @@
   .btn-primary {
     @apply px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition cursor-pointer;
   }
+
+  /* Main centered container for the metronome widget */
+  .metronome-card {
+    @apply max-w-md mx-auto bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl space-y-6;
+  }
+
+  /* Base circle shape for each beat indicator dot */
+  .beat-dot {
+    @apply w-4 h-4 rounded-full transition-transform duration-75;
+  }
+
+  /* Dot states: unlit, normal active beat, and accented Beat 1 */
+  .beat-dot-idle {
+    @apply bg-slate-700;
+  }
+
+  .beat-dot-active {
+    @apply bg-indigo-400 scale-125;
+  }
+
+  .beat-dot-accent {
+    @apply bg-amber-400 scale-125;
+  }
+
+  /* Square minus (-) and plus (+) buttons next to the BPM display */
+  .bpm-step-btn {
+    @apply w-12 h-12 rounded-xl bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-slate-100 transition cursor-pointer;
+  }
+
+  /* Dark-mode dropdown for picking 4/4, 3/4, 2/4, or 6/8 */
+  .metro-select {
+    @apply bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer;
+  }
+
+  /* Secondary full-width button for Tap Tempo */
+  .tap-btn {
+    @apply w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sm font-medium text-slate-200 transition cursor-pointer;
+  }
+
+  /* Primary Start / Stop button base + color variants */
+  .metronome-toggle {
+    @apply w-full py-3.5 rounded-xl font-semibold text-base text-white flex items-center justify-center gap-2 transition cursor-pointer;
+  }
+
+  .metronome-start {
+    @apply bg-indigo-600 hover:bg-indigo-500;
+  }
+
+  .metronome-stop {
+    @apply bg-rose-600 hover:bg-rose-500;
+  }
 }
