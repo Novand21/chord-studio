@@ -39,6 +39,18 @@ app.get('/api/progressions', async (req, res) => {
     res.status(500).json({ error: 'Failed to load progressions' });
   }
 });
+// GET /api/lessons — returns all music theory lessons from Neon PostgreSQL
+app.get('/api/lessons', async (req, res) => {
+  try{
+    const { rows } = await pool.query('SELECT * FROM lessons ORDER BY id ASC')
+    res.json(rows)
+  }
+  catch{
+    console.error('Lessons error: ', err)
+    res.status(500).json({ error: 'Failed to load lessons from database '})
+  }
+})
+
 
 // POST /api/progressions — saves a new user-created chord progression to Neon
 app.post('/api/progressions', async (req, res) => {

@@ -156,4 +156,67 @@
   .btn-secondary {
     @apply px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sm font-medium text-slate-100 flex items-center gap-1.5 transition cursor-pointer;
   }
+  /* Scrollable wrapper so the 2-octave piano stays usable on narrow screens */
+  .piano-frame {
+    @apply bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-6 overflow-x-auto;
+  }
+
+  /* White piano key (takes an equal 1/14 slice of the keyboard width) */
+  .piano-white-key {
+    @apply relative flex-1 h-44 sm:h-52 border border-slate-700/80 rounded-b-xl flex flex-col justify-end items-center pb-2.5 text-xs font-mono transition select-none cursor-pointer;
+  }
+
+  .piano-white-idle {
+    @apply bg-slate-100 text-slate-500 hover:bg-slate-200;
+  }
+
+  .piano-white-scale {
+    @apply bg-indigo-500 text-white border-indigo-400 hover:bg-indigo-400;
+  }
+
+  .piano-white-root {
+    @apply bg-amber-400 text-slate-950 font-bold border-amber-300 hover:bg-amber-300;
+  }
+
+  .piano-white-playing {
+    @apply bg-emerald-400 text-slate-950 font-bold scale-[0.98];
+  }
+
+  /* Black piano key (floats over the seam between two white keys) */
+  .piano-black-key {
+    @apply absolute top-0 z-10 w-[4.6%] h-28 sm:h-32 -translate-x-1/2 rounded-b-lg border border-slate-950 flex flex-col justify-end items-center pb-2 text-[10px] font-mono shadow-lg transition select-none cursor-pointer;
+  }
+
+  .piano-black-idle {
+    @apply bg-slate-950 text-slate-400 hover:bg-slate-800;
+  }
+
+  .piano-black-scale {
+    @apply bg-indigo-700 text-white border-indigo-400 hover:bg-indigo-600;
+  }
+
+  .piano-black-root {
+    @apply bg-amber-500 text-slate-950 font-bold border-amber-300 hover:bg-amber-400;
+  }
+
+  .piano-black-playing {
+    @apply bg-emerald-400 text-slate-950 font-bold;
+  }
+
+  /* Mode toggle buttons (Scale vs Chord) */
+  .mode-toggle-group {
+    @apply inline-flex bg-slate-950 border border-slate-800 rounded-xl p-1;
+  }
+
+  .mode-toggle-btn {
+    @apply px-3.5 py-1.5 rounded-lg text-sm font-medium transition cursor-pointer;
+  }
+
+  .mode-toggle-active {
+    @apply bg-indigo-600 text-white;
+  }
+
+  .mode-toggle-idle {
+    @apply text-slate-400 hover:text-slate-100;
+  }
 }

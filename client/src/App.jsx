@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { BookOpen, Gauge, Music } from 'lucide-react';
 import ChordPlayerPage from './pages/ChordPlayerPage';
 import MetronomePage from './pages/MetronomePage';
+import TheoryPage from './pages/TheoryPage';
 
 export default function App() {
   // Tracks which tab is currently visible in the main workspace
@@ -44,11 +45,7 @@ export default function App() {
       <main className="studio-main">
         {activeTab === 'chords' && <ChordPlayerPage />}
         {activeTab === 'metronome' && <MetronomePage />}
-        {activeTab === 'theory' && (
-          <div className="studio-placeholder">
-            Music Theory Essentials workspace ready — interactive piano &amp; lessons coming up!
-          </div>
-        )}
+        {activeTab === 'theory' && <TheoryPage />}
       </main>
     </div>
   );

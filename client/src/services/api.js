@@ -33,3 +33,10 @@ export async function deleteProgression(id){
     return data
 }
 
+// Fetch all music theory lessons from Express/Neon
+export async function fetchLessons(){
+    const res = await fetch(`${API_BASE}/api/lessons`)
+    if (!res.ok) throw new Error('Failed to load lessons');
+    return res.json();
+}
+
