@@ -123,4 +123,37 @@
   .metronome-stop {
     @apply bg-rose-600 hover:bg-rose-500;
   }
+
+  /* Main control panel bar above the chord grid */
+  .player-toolbar {
+    @apply bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4;
+  }
+
+  /* Interactive chord slot card inside the progression grid */
+  .chord-slot {
+    @apply relative bg-slate-900 border rounded-2xl p-5 text-center transition cursor-pointer select-none;
+  }
+
+  .chord-slot-idle {
+    @apply border-slate-800 hover:border-indigo-500/60;
+  }
+
+  .chord-slot-active {
+    @apply border-indigo-400 bg-indigo-600/20 shadow-lg shadow-indigo-600/20 scale-[1.03];
+  }
+
+  /* Small X button in the top-right corner of each chord card */
+  .chord-remove-btn {
+    @apply absolute top-2 right-2 p-1 rounded-md text-slate-500 hover:text-rose-400 hover:bg-slate-800 transition cursor-pointer;
+  }
+
+  /* Dark-mode text input for naming a saved progression */
+  .studio-input {
+    @apply bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+  }
+
+  /* Small outline button for secondary actions */
+  .btn-secondary {
+    @apply px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-sm font-medium text-slate-100 flex items-center gap-1.5 transition cursor-pointer;
+  }
 }
